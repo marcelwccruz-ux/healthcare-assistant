@@ -1,0 +1,8 @@
+# Arquivos e pastas para ignorar
+__pycache__/
+.env
+*.db
+node_modules/
+*.log
+.idea/
+.vscode/
